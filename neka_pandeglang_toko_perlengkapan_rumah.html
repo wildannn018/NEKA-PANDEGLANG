@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEKA PANDEGLANG | Toko Perlengkapan Rumah Lengkap & Nyaman</title>
+    <meta name="description" content="NEKA PANDEGLANG - Toko Perlengkapan Rumah terlengkap di Pandeglang, Banten. Rating 5,0 bintang (349 ulasan). Tempat luas, parkiran lega, buka mulai pukul 08.00 WIB.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Konfigurasi Tailwind Kustom -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#132A46',
+                            navyLight: '#1E3F66',
+                            terracotta: '#D96B43',
+                            terracottaDark: '#B85430',
+                            emerald: '#1E6B52',
+                            cream: '#FAF8F5',
+                            sand: '#F2EDE4',
+                            gold: '#F59E0B'
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -5px rgba(19, 42, 70, 0.06)',
+                        'card': '0 4px 20px -2px rgba(19, 42, 70, 0.05)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF8F5;
+            color: #1E293B;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF8F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94A3B8;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-terracotta selection:text-white">
+
+    <!-- Top Info Bar -->
+    <div class="bg-brand-navy text-white text-xs sm:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-1.5">
+                    <i data-lucide="clock" class="w-3.5 h-3.5 text-brand-gold"></i>
+                    <span>Buka Setiap Hari: <strong>08.00 WIB</strong></span>
+                </span>
+                <span class="hidden md:flex items-center gap-1.5 text-slate-300">
+                    <span>•</span>
+                    <i data-lucide="car" class="w-3.5 h-3.5 text-emerald-400"></i>
+                    <span>Area Belanja Luas & Parkiran Lega</span>
+                </span>
+            </div>
+            <div class="flex items-center gap-3 ml-auto sm:ml-0">
+                <a href="tel:08175205826" class="hover:text-brand-gold transition flex items-center gap-1">
+                    <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+                    <span>0817-5205-826</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-18 py-3.5">
+                <!-- Logo -->
+                <a href="#beranda" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-brand-navy flex items-center justify-center text-white shadow-md group-hover:bg-brand-terracotta transition-colors">
+                        <i data-lucide="home" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <span class="font-heading font-extrabold text-lg sm:text-xl tracking-tight text-brand-navy block leading-none">
+                            NEKA <span class="text-brand-terracotta">PANDEGLANG</span>
+                        </span>
+                        <span class="text-[11px] font-medium text-slate-500 tracking-wider uppercase">Toko Perlengkapan Rumah</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-600">
+                    <a href="#beranda" class="hover:text-brand-terracotta transition-colors">Beranda</a>
+                    <a href="#keunggulan" class="hover:text-brand-terracotta transition-colors">Keunggulan</a>
+                    <a href="#katalog" class="hover:text-brand-terracotta transition-colors">Kategori Produk</a>
+                    <a href="#ulasan" class="hover:text-brand-terracotta transition-colors">Ulasan (349)</a>
+                    <a href="#lokasi" class="hover:text-brand-terracotta transition-colors">Lokasi & Kontak</a>
+                </nav>
+
+                <!-- CTA & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/628175205826?text=Halo%20NEKA%20PANDEGLANG,%20saya%20ingin%20bertanya%20tentang%20perlengkapan%20rumah." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="hidden sm:inline-flex items-center gap-2 bg-brand-emerald hover:bg-emerald-800 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition-all transform hover:-translate-y-0.5">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>Hubungi WhatsApp</span>
+                    </a>
+                    
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" aria-label="Buka Menu" class="lg:hidden p-2.5 rounded-xl text-brand-navy hover:bg-slate-100 transition">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#beranda" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-sand hover:text-brand-navy">Beranda</a>
+            <a href="#keunggulan" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-sand hover:text-brand-navy">Keunggulan Toko</a>
+            <a href="#katalog" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-sand hover:text-brand-navy">Kategori Produk</a>
+            <a href="#ulasan" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-sand hover:text-brand-navy">Ulasan Pelanggan (5,0 ★)</a>
+            <a href="#lokasi" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-sand hover:text-brand-navy">Lokasi & Jam Buka</a>
+            <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+                <a href="https://wa.me/628175205826?text=Halo%20NEKA%20PANDEGLANG,%20saya%20ingin%20bertanya%20tentang%20produk." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full flex items-center justify-center gap-2 bg-brand-emerald text-white font-semibold py-3 rounded-xl">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    <span>Chat via WhatsApp</span>
+                </a>
+                <a href="tel:08175205826" class="w-full flex items-center justify-center gap-2 bg-brand-sand text-brand-navy font-semibold py-3 rounded-xl">
+                    <i data-lucide="phone" class="w-5 h-5"></i>
+                    <span>Telepon: 0817-5205-826</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative pt-10 pb-16 lg:pt-16 lg:pb-24 overflow-hidden">
+        <!-- Decorative Background Shapes -->
+        <div class="absolute top-0 right-0 -translate-y-12 translate-x-1/4 w-96 h-96 bg-brand-terracotta/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-96 h-96 bg-brand-navy/5 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Hero Left Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Google Rating Badge -->
+                    <div class="inline-flex items-center gap-2.5 bg-white border border-amber-200/80 shadow-sm px-4 py-2 rounded-full">
+                        <div class="flex items-center text-brand-gold">
+                            <span class="font-heading font-bold text-brand-navy text-sm mr-1.5">5,0</span>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                        </div>
+                        <span class="text-xs sm:text-sm font-medium text-slate-600 border-l border-slate-200 pl-2.5">
+                            349 Ulasan Pelanggan
+                        </span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy leading-tight tracking-tight">
+                        Solusi Lengkap Perlengkapan Rumah Tangga di <span class="text-brand-terracotta">Pandeglang</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Temukan ribuan kebutuhan dapur, kamar mandi, ruang keluarga, hingga wadah penyimpanan berkualitas. Nikmati pengalaman belanja nyaman dengan <strong class="text-brand-navy">area toko yang luas dan parkiran lega</strong>.
+                    </p>
+
+                    <!-- Operational Status Pill -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 text-sm">
+                        <div id="hero-status-badge" class="inline-flex items-center gap-2 bg-emerald-50 text-brand-emerald border border-emerald-200 px-3.5 py-1.5 rounded-lg font-medium">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                            <span>Buka Mulai Pukul 08.00 WIB</span>
+                        </div>
+                        <div class="inline-flex items-center gap-1.5 text-slate-600 bg-white border border-slate-200 px-3.5 py-1.5 rounded-lg">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-brand-terracotta"></i>
+                            <span>Pandeglang, Banten</span>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
+                        <a href="#katalog" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-navy hover:bg-brand-navyLight text-white font-semibold px-7 py-3.5 rounded-xl shadow-md transition-all transform hover:-translate-y-0.5">
+                            <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                            <span>Lihat Kategori Produk</span>
+                        </a>
+                        <a href="https://wa.me/628175205826?text=Halo%20NEKA%20PANDEGLANG,%20saya%20ingin%20tanya%20ketersediaan%20barang." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-terracotta hover:bg-brand-terracottaDark text-white font-semibold px-7 py-3.5 rounded-xl shadow-md transition-all transform hover:-translate-y-0.5">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            <span>Hubungi via WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Right Visual Illustration / Retail Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-white p-6 sm:p-8 rounded-3xl shadow-soft border border-slate-100">
+                        <!-- Custom Modern SVG Illustration: Home Living & Spacious Retail -->
+                        <div class="bg-brand-sand/70 rounded-2xl p-6 mb-6 relative overflow-hidden">
+                            <svg viewBox="0 0 400 260" class="w-full h-auto drop-shadow-sm" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Background Arch -->
+                                <path d="M50 230V110C50 55 110 20 200 20C290 20 350 55 350 110V230H50Z" fill="#FAF8F5"/>
+                                <!-- Floor -->
+                                <rect x="25" y="225" width="350" height="12" rx="6" fill="#132A46"/>
+                                <!-- Shelving Unit Left -->
+                                <rect x="65" y="75" width="75" height="150" rx="8" fill="#E2E8F0"/>
+                                <rect x="73" y="88" width="59" height="6" rx="3" fill="#94A3B8"/>
+                                <rect x="73" y="132" width="59" height="6" rx="3" fill="#94A3B8"/>
+                                <rect x="73" y="176" width="59" height="6" rx="3" fill="#94A3B8"/>
+                                <!-- Storage Boxes on Shelf -->
+                                <rect x="78" y="68" width="22" height="20" rx="4" fill="#D96B43"/>
+                                <rect x="105" y="72" width="22" height="16" rx="4" fill="#1E6B52"/>
+                                <rect x="78" y="110" width="48" height="22" rx="4" fill="#132A46"/>
+                                <circle cx="92" cy="162" r="12" fill="#F59E0B"/>
+                                <rect x="108" y="152" width="18" height="24" rx="4" fill="#D96B43"/>
+
+                                <!-- Center Cozy Home Living Display -->
+                                <!-- Lamp -->
+                                <path d="M185 45H215L223 72H177L185 45Z" fill="#D96B43"/>
+                                <rect x="198" y="72" width="4" height="25" fill="#132A46"/>
+                                <!-- Modern Sofa / Chair -->
+                                <rect x="155" y="155" width="90" height="45" rx="12" fill="#132A46"/>
+                                <rect x="148" y="172" width="14" height="35" rx="6" fill="#1E3F66"/>
+                                <rect x="238" y="172" width="14" height="35" rx="6" fill="#1E3F66"/>
+                                <rect x="165" y="200" width="6" height="25" rx="3" fill="#94A3B8"/>
+                                <rect x="229" y="200" width="6" height="25" rx="3" fill="#94A3B8"/>
+                                <!-- Cushion -->
+                                <rect x="175" y="162" width="22" height="22" rx="6" fill="#F59E0B"/>
+                                <rect x="203" y="162" width="22" height="22" rx="6" fill="#FAF8F5"/>
+
+                                <!-- Plant & Kitchenware Right -->
+                                <rect x="275" y="165" width="48" height="60" rx="8" fill="#1E6B52"/>
+                                <path d="M299 165C299 135 275 125 275 125C275 125 292 145 299 165Z" fill="#10B981"/>
+                                <path d="M299 165C299 130 325 120 325 120C325 120 308 142 299 165Z" fill="#059669"/>
+                                <path d="M299 155V115" stroke="#059669" stroke-width="4" stroke-linecap="round"/>
+
+                                <!-- Floating Checkmark Badge -->
+                                <circle cx="325" cy="65" r="24" fill="#1E6B52"/>
+                                <path d="M315 65L322 72L336 58" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+
+                        <!-- Visitor Highlight Quote Box -->
+                        <div class="bg-brand-cream border border-slate-200/80 rounded-2xl p-4 flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-full bg-brand-terracotta/15 text-brand-terracotta flex items-center justify-center shrink-0 mt-0.5">
+                                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-brand-terracotta mb-1">Kata Pengunjung</p>
+                                <p class="text-sm font-medium text-brand-navy leading-snug">
+                                    "Tempatnya luas dan parkirannya lega, belanja kebutuhan rumah jadi sangat nyaman tanpa berdesakan."
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Keunggulan Utama Section -->
+    <section id="keunggulan" class="py-16 lg:py-20 bg-white border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-terracotta">Keunggulan Kami</span>
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-brand-navy mt-2">
+                    Mengapa Belanja di NEKA PANDEGLANG?
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Kami menghadirkan standar kenyamanan berbelanja perlengkapan rumah tangga terbaik bagi keluarga di Pandeglang.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="reveal bg-brand-cream hover:bg-white p-6 rounded-2xl border border-slate-200/70 hover:border-brand-terracotta/40 hover:shadow-soft transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-navy text-white flex items-center justify-center mb-5 group-hover:bg-brand-terracotta transition-colors">
+                        <i data-lucide="maximize-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-2">Tempat Luas & Nyaman</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Lorong belanja dirancang lega dengan penataan rak yang rapi dan terang, memudahkan Anda memilih barang dengan leluasa.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="reveal bg-brand-cream hover:bg-white p-6 rounded-2xl border border-slate-200/70 hover:border-brand-terracotta/40 hover:shadow-soft transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-emerald text-white flex items-center justify-center mb-5 group-hover:bg-brand-terracotta transition-colors">
+                        <i data-lucide="car" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-2">Parkiran Lega & Aman</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Halaman parkir sangat luas untuk kendaraan roda dua maupun mobil, memudahkan akses bongkar muat barang belanjaan Anda.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="reveal bg-brand-cream hover:bg-white p-6 rounded-2xl border border-slate-200/70 hover:border-brand-terracotta/40 hover:shadow-soft transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-terracotta text-white flex items-center justify-center mb-5 group-hover:bg-brand-navy transition-colors">
+                        <i data-lucide="layers" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-2">Produk Lengkap & Berkualitas</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Tersedia ribuan pilihan alat masak, perlengkapan kamar mandi, kebersihan, dekorasi, hingga box penyimpanan serbaguna.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="reveal bg-brand-cream hover:bg-white p-6 rounded-2xl border border-slate-200/70 hover:border-brand-terracotta/40 hover:shadow-soft transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500 text-white flex items-center justify-center mb-5 group-hover:bg-brand-navy transition-colors">
+                        <i data-lucide="award" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-2">Rating Sempurna 5,0 ★</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Dipercaya oleh ratusan pelanggan dengan skor sempurna 5,0 bintang dari 349 ulasan untuk pelayanan ramah dan harga bersahabat.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Katalog Kategori Produk Interaktif -->
+    <section id="katalog" class="py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-terracotta">Katalog Pilihan</span>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-brand-navy mt-2">
+                        Kategori Perlengkapan Rumah
+                    </h2>
+                    <p class="text-slate-600 mt-2 text-sm sm:text-base max-w-xl">
+                        Pilih kategori di bawah ini untuk melihat koleksi unggulan kami atau tanyakan langsung ketersediaan stok via WhatsApp.
+                    </p>
+                </div>
+                
+                <!-- Search Input in Catalog -->
+                <div class="relative w-full md:w-72">
+                    <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                    <input type="text" id="catalog-search" placeholder="Cari perlengkapan rumah..." 
+                           class="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-terracotta/30 focus:border-brand-terracotta transition">
+                </div>
+            </div>
+
+            <!-- Interactive Category Filter Tabs -->
+            <div id="category-tabs" class="flex flex-wrap gap-2.5 mb-8 reveal">
+                <button data-category="all" class="tab-btn active bg-brand-navy text-white px-4 py-2.5 rounded-xl text-sm font-semibold transition shadow-sm">
+                    Semua Kategori
+                </button>
+                <button data-category="dapur" class="tab-btn bg-white text-slate-600 hover:bg-brand-sand border border-slate-200 px-4 py-2.5 rounded-xl text-sm font-medium transition">
+                    Peralatan Dapur & Masak
+                </button>
+                <button data-category="kamar-mandi" class="tab-btn bg-white text-slate-600 hover:bg-brand-sand border border-slate-200 px-4 py-2.5 rounded-xl text-sm font-medium transition">
+                    Kamar Mandi & Kebersihan
+                </button>
+                <button data-category="dekorasi" class="tab-btn bg-white text-slate-600 hover:bg-brand-sand border border-slate-200 px-4 py-2.5 rounded-xl text-sm font-medium transition">
+                    Dekorasi & Ruang Keluarga
+                </button>
+                <button data-category="penyimpanan" class="tab-btn bg-white text-slate-600 hover:bg-brand-sand border border-slate-200 px-4 py-2.5 rounded-xl text-sm font-medium transition">
+                    Wadah Penyimpanan & Organizer
+                </button>
+                <button data-category="elektronik" class="tab-btn bg-white text-slate-600 hover:bg-brand-sand border border-slate-200 px-4 py-2.5 rounded-xl text-sm font-medium transition">
+                    Elektronik Rumah Ringan
+                </button>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div id="product-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cards will be dynamically rendered by JS -->
+            </div>
+
+            <!-- Empty State when search has no match -->
+            <div id="empty-catalog" class="hidden text-center py-12 bg-white rounded-2xl border border-slate-200 mt-6">
+                <i data-lucide="package-search" class="w-12 h-12 text-slate-400 mx-auto mb-3"></i>
+                <h3 class="text-lg font-bold text-brand-navy">Produk tidak ditemukan di daftar cepat</h3>
+                <p class="text-sm text-slate-500 mt-1 mb-4">Jangan khawatir, kami memiliki ribuan item lainnya di toko fisik kami.</p>
+                <a href="https://wa.me/628175205826?text=Halo%20NEKA%20PANDEGLANG,%20saya%20sedang%20mencari%20barang%20perlengkapan%20rumah." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 bg-brand-emerald text-white text-sm font-semibold px-5 py-2.5 rounded-xl">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>Tanyakan Langsung via WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ulasan Pelanggan (Social Proof) -->
+    <section id="ulasan" class="py-16 lg:py-24 bg-brand-navy text-white relative overflow-hidden">
+        <!-- Subtle Pattern -->
+        <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8 mb-12 reveal">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-gold">Testimoni Pelanggan</span>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold mt-2">
+                        Dipercaya Ratusan Keluarga di Pandeglang
+                    </h2>
+                    <p class="text-slate-300 mt-2 text-sm sm:text-base max-w-xl">
+                        Kepuasan pengunjung adalah prioritas utama kami. Lihat pengalaman belanja mereka di NEKA PANDEGLANG.
+                    </p>
+                </div>
+
+                <!-- Score Summary Card -->
+                <div class="bg-brand-navyLight/90 border border-white/10 p-6 rounded-2xl flex items-center gap-5 shrink-0">
+                    <div class="text-center">
+                        <div class="text-4xl sm:text-5xl font-extrabold text-white font-heading">5,0</div>
+                        <div class="text-xs text-slate-300 mt-1">dari 5,0</div>
+                    </div>
+                    <div class="border-l border-white/15 pl-5">
+                        <div class="flex items-center gap-1 text-brand-gold mb-1.5">
+                            <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+                        </div>
+                        <p class="text-sm font-semibold text-white">Berdasarkan 349 Ulasan</p>
+                        <p class="text-xs text-emerald-300 mt-0.5 flex items-center gap-1">
+                            <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+                            <span>Ulasan Terverifikasi di Google</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reviews Grid -->
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="reveal bg-white text-slate-800 p-6 rounded-2xl shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-brand-gold">
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                            </div>
+                            <span class="text-xs font-medium text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Tempat Luas</span>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                            "Toko perlengkapan rumah paling nyaman di Pandeglang. Tempatnya luas banget, barang-barang tertata rapi per kategori jadi gampang nyarinya. Parkirannya juga lega untuk mobil."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-brand-terracotta/15 text-brand-terracotta font-bold flex items-center justify-center text-sm">
+                            RN
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-brand-navy">Rina Novianti</h4>
+                            <p class="text-xs text-slate-400">Pelanggan Lokal • Pandeglang</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="reveal bg-white text-slate-800 p-6 rounded-2xl shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-brand-gold">
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                            </div>
+                            <span class="text-xs font-medium text-brand-navy bg-slate-100 px-2.5 py-1 rounded-full">Lengkap</span>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                            "Cari perabotan dapur, box container, sampai alat kebersihan semuanya ada di satu tempat. Pelayanannya ramah dan sigap membantu mencarikan stok barang yang dibutuhkan."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-brand-navy/15 text-brand-navy font-bold flex items-center justify-center text-sm">
+                            AH
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-brand-navy">Ahmad Hidayat</h4>
+                            <p class="text-xs text-slate-400">Pelanggan Lokal • Pandeglang</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="reveal bg-white text-slate-800 p-6 rounded-2xl shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-brand-gold">
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+                            </div>
+                            <span class="text-xs font-medium text-amber-700 bg-amber-50 px-2.5 py-1 rounded-full">Parkir Lega</span>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                            "Senang belanja di Neka Pandeglang karena akses masuk dan area parkirnya luas. Harga terjangkau, kualitas barang bagus, dan buka pagi jam 08.00 sudah siap melayani."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-brand-emerald/15 text-brand-emerald font-bold flex items-center justify-center text-sm">
+                            SW
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-brand-navy">Siti Wulandari</h4>
+                            <p class="text-xs text-slate-400">Pelanggan Lokal • Banten</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kunjungan, Jam Operasional & Form Cek Stok -->
+    <section id="lokasi" class="py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+                
+                <!-- Left Column: Store Visit & Operational Info -->
+                <div class="lg:col-span-6 space-y-6 reveal">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-terracotta">Kunjungi Toko Kami</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mt-2">
+                            Informasi Lokasi & Jam Operasional
+                        </h2>
+                        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                            Silakan datang langsung ke toko kami di Pandeglang atau hubungi tim kami terlebih dahulu untuk menanyakan ketersediaan produk.
+                        </p>
+                    </div>
+
+                    <!-- Info Cards -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-card space-y-5">
+                        <!-- Jam Operasional -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="clock" class="w-5 h-5"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-wrap items-center justify-between gap-2">
+                                    <h3 class="font-bold text-brand-navy">Jam Operasional</h3>
+                                    <span id="live-open-status" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800">
+                                        Buka pukul 08.00 WIB
+                                    </span>
+                                </div>
+                                <p class="text-sm text-slate-600 mt-1">Setiap Hari (Senin – Minggu): <strong>Mulai pukul 08.00 WIB</strong></p>
+                            </div>
+                        </div>
+
+                        <hr class="border-slate-100">
+
+                        <!-- Lokasi & Fasilitas -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-brand-terracotta/10 text-brand-terracotta flex items-center justify-center shrink-0">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-bold text-brand-navy">Lokasi Toko</h3>
+                                <p class="text-sm text-slate-600 mt-1">
+                                    NEKA PANDEGLANG — Kabupaten Pandeglang, Banten
+                                </p>
+                                <p class="text-xs text-emerald-700 font-medium mt-1.5 flex items-center gap-1.5">
+                                    <i data-lucide="check-circle" class="w-3.5 h-3.5"></i>
+                                    <span>Tersedia area parkir luas untuk motor & mobil</span>
+                                </p>
+                                <div class="mt-3">
+                                    <a href="https://www.google.com/maps/search/?api=1&query=NEKA+PANDEGLANG" 
+                                       target="_blank" rel="noopener noreferrer"
+                                       class="inline-flex items-center gap-2 text-sm font-semibold text-brand-navy hover:text-brand-terracotta bg-brand-sand hover:bg-brand-sand/80 px-4 py-2 rounded-xl transition">
+                                        <i data-lucide="navigation" class="w-4 h-4 text-brand-terracotta"></i>
+                                        <span>Buka Petunjuk Arah (Google Maps)</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr class="border-slate-100">
+
+                        <!-- Kontak Cepat -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-brand-emerald flex items-center justify-center shrink-0">
+                                <i data-lucide="phone-call" class="w-5 h-5"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="font-bold text-brand-navy">Telepon & WhatsApp</h3>
+                                <p class="text-sm text-slate-600 mt-1">0817-5205-826 (Respon cepat pada jam operasional)</p>
+                                <div class="mt-3 flex flex-wrap gap-2.5">
+                                    <a href="https://wa.me/628175205826?text=Halo%20NEKA%20PANDEGLANG,%20saya%20ingin%20bertanya%20tentang%20toko%20dan%20produk." 
+                                       target="_blank" rel="noopener noreferrer"
+                                       class="inline-flex items-center gap-2 bg-brand-emerald hover:bg-emerald-800 text-white text-sm font-semibold px-4 py-2.5 rounded-xl transition">
+                                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                        <span>Chat WhatsApp</span>
+                                    </a>
+                                    <a href="tel:08175205826" 
+                                       class="inline-flex items-center gap-2 bg-white border border-slate-300 hover:border-brand-navy text-brand-navy text-sm font-semibold px-4 py-2.5 rounded-xl transition">
+                                        <i data-lucide="phone" class="w-4 h-4"></i>
+                                        <span>Telepon Langsung</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Stock Check Form via WhatsApp -->
+                <div class="lg:col-span-6 reveal">
+                    <div class="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-soft">
+                        <div class="flex items-center gap-3 mb-2">
+                            <div class="w-10 h-10 rounded-xl bg-brand-navy text-white flex items-center justify-center">
+                                <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-extrabold text-brand-navy">Cek Ketersediaan Barang</h3>
+                                <p class="text-xs text-slate-500">Pesan otomatis diteruskan ke WhatsApp NEKA PANDEGLANG</p>
+                            </div>
+                        </div>
+
+                        <form id="stock-check-form" class="mt-6 space-y-4">
+                            <div>
+                                <label for="customer-name" class="block text-sm font-semibold text-brand-navy mb-1.5">Nama Anda</label>
+                                <input type="text" id="customer-name" required placeholder="Contoh: Ibu Rina / Pak Budi"
+                                       class="w-full px-4 py-3 rounded-xl bg-brand-cream border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-terracotta/30 focus:border-brand-terracotta transition">
+                            </div>
+
+                            <div>
+                                <label for="item-category" class="block text-sm font-semibold text-brand-navy mb-1.5">Kategori Kebutuhan</label>
+                                <select id="item-category" 
+                                        class="w-full px-4 py-3 rounded-xl bg-brand-cream border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-terracotta/30 focus:border-brand-terracotta transition">
+                                    <option value="Peralatan Dapur & Masak">Peralatan Dapur & Masak</option>
+                                    <option value="Perlengkapan Kamar Mandi & Kebersihan">Perlengkapan Kamar Mandi & Kebersihan</option>
+                                    <option value="Dekorasi & Ruang Keluarga">Dekorasi & Ruang Keluarga</option>
+                                    <option value="Wadah Penyimpanan & Organizer">Wadah Penyimpanan & Organizer</option>
+                                    <option value="Elektronik Rumah Tangga Ringan">Elektronik Rumah Tangga Ringan</option>
+                                    <option value="Lainnya / Banyak Item">Lainnya / Daftar Belanja</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="item-detail" class="block text-sm font-semibold text-brand-navy mb-1.5">Nama / Detail Barang yang Dicari</label>
+                                <textarea id="item-detail" rows="3" required placeholder="Contoh: Rak piring susun plastik, container box 45 liter, atau alat pel lantai..."
+                                          class="w-full px-4 py-3 rounded-xl bg-brand-cream border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-terracotta/30 focus:border-brand-terracotta transition"></textarea>
+                            </div>
+
+                            <button type="submit" 
+                                    class="w-full flex items-center justify-center gap-2 bg-brand-terracotta hover:bg-brand-terracottaDark text-white font-bold py-3.5 px-6 rounded-xl shadow-md transition-all transform hover:-translate-y-0.5">
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                                <span>Kirim Pertanyaan Stok ke WhatsApp</span>
+                            </button>
+                        </form>
+
+                        <!-- Feedback Toast inside Form -->
+                        <div id="form-feedback" class="hidden mt-4 p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-medium flex items-center gap-2">
+                            <i data-lucide="check-circle" class="w-4 h-4 shrink-0"></i>
+                            <span>Membuka WhatsApp untuk mengirim pertanyaan stok Anda...</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navy text-slate-300 pt-14 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+                <!-- Brand Col -->
+                <div class="lg:col-span-2 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-brand-terracotta flex items-center justify-center text-white">
+                            <i data-lucide="home" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <span class="font-heading font-extrabold text-xl text-white tracking-tight block leading-none">
+                                NEKA PANDEGLANG
+                            </span>
+                            <span class="text-xs text-slate-400">Toko Perlengkapan Rumah</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+                        Pusat belanja perlengkapan rumah tangga lengkap, rapi, dan nyaman di Pandeglang, Banten. Dilengkapi area belanja luas serta parkiran lega untuk kenyamanan keluarga Anda.
+                    </p>
+                    <div class="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-3.5 py-2 rounded-xl text-xs">
+                        <span class="text-brand-gold font-bold">5,0 ★★★★★</span>
+                        <span class="text-slate-300">(349 Ulasan Pelanggan)</span>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Navigasi</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#beranda" class="hover:text-white transition">Beranda</a></li>
+                        <li><a href="#keunggulan" class="hover:text-white transition">Keunggulan Toko</a></li>
+                        <li><a href="#katalog" class="hover:text-white transition">Kategori Produk</a></li>
+                        <li><a href="#ulasan" class="hover:text-white transition">Ulasan Pelanggan</a></li>
+                        <li><a href="#lokasi" class="hover:text-white transition">Lokasi & Cek Stok</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact & Hours -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Kontak & Jam Buka</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="clock" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                            <span>Buka setiap hari mulai pukul <strong>08.00 WIB</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="phone" class="w-4 h-4 text-brand-terracotta shrink-0 mt-0.5"></i>
+                            <a href="tel:08175205826" class="hover:text-white transition">0817-5205-826</a>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                            <span>Pandeglang, Banten</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+                <p>&copy; <span id="current-year">2026</span> NEKA PANDEGLANG. Hak Cipta Dilindungi.</p>
+                <p>Toko Perlengkapan Rumah • Tempat Luas & Parkiran Lega</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button for Mobile & Desktop -->
+    <a href="https://wa.me/628175205826?text=Halo%20NEKA%20PANDEGLANG,%20saya%20ingin%20bertanya%20tentang%20perlengkapan%20rumah." 
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Hubungi NEKA PANDEGLANG via WhatsApp"
+       class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 bg-brand-emerald hover:bg-emerald-800 text-white px-4 py-3.5 rounded-full shadow-xl transition-transform hover:scale-105">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+        <span class="font-semibold text-sm hidden sm:inline">Chat WhatsApp</span>
+    </a>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Inisialisasi ikon Lucide
+        lucide.createIcons();
+
+        // Data Produk / Kategori Katalog Interaktif
+        const catalogItems = [
+            {
+                id: 1,
+                category: 'dapur',
+                categoryLabel: 'Peralatan Dapur & Masak',
+                title: 'Set Alat Masak & Wajan Anti Lengket',
+                desc: 'Panci, wajan penggorengan, spatula silikon, pisau dapur, hingga talenan food-grade.',
+                tag: 'Terlaris',
+                icon: 'utensils',
+                color: 'bg-orange-50 text-brand-terracotta'
+            },
+            {
+                id: 2,
+                category: 'dapur',
+                categoryLabel: 'Peralatan Dapur & Masak',
+                title: 'Peralatan Makan & Rak Piring Susun',
+                desc: 'Piring keramik & melamin, mangkuk, gelas set, termos air panas, serta rak piring tertutup.',
+                tag: 'Lengkap',
+                icon: 'coffee',
+                color: 'bg-orange-50 text-brand-terracotta'
+            },
+            {
+                id: 3,
+                category: 'kamar-mandi',
+                categoryLabel: 'Kamar Mandi & Kebersihan',
+                title: 'Alat Pel Lantai & Sapu Modern',
+                desc: 'Spin mop praktis, sapu ijuk & nilon, pengki, sikat lantai kamar mandi, dan lap microfiber.',
+                tag: 'Favorit Keluarga',
+                icon: 'sparkles',
+                color: 'bg-emerald-50 text-brand-emerald'
+            },
+            {
+                id: 4,
+                category: 'kamar-mandi',
+                categoryLabel: 'Kamar Mandi & Kebersihan',
+                title: 'Ember, Gayung & Rak Sabun Sudut',
+                desc: 'Bak mandi plastik tebal, ember berbagai ukuran, keranjang cucian baju, dan tempat sabun.',
+                tag: 'Tahan Lama',
+                icon: 'droplets',
+                color: 'bg-emerald-50 text-brand-emerald'
+            },
+            {
+                id: 5,
+                category: 'penyimpanan',
+                categoryLabel: 'Wadah Penyimpanan & Organizer',
+                title: 'Container Box & Lemari Plastik Susun',
+                desc: 'Kotak penyimpanan beroda kapasitas besar (30L–100L), laci serbaguna, dan toples kedap udara.',
+                tag: 'Best Seller',
+                icon: 'archive',
+                color: 'bg-blue-50 text-brand-navy'
+            },
+            {
+                id: 6,
+                category: 'dekorasi',
+                categoryLabel: 'Dekorasi & Ruang Keluarga',
+                title: 'Keset, Jam Dinding & Keranjang Estetik',
+                desc: 'Keset anti-slip, jam dinding minimalis, vas bunga dekoratif, dan bantal kursi sofa.',
+                tag: 'Estetik',
+                icon: 'sofa',
+                color: 'bg-amber-50 text-amber-600'
+            },
+            {
+                id: 7,
+                category: 'elektronik',
+                categoryLabel: 'Elektronik Rumah Ringan',
+                title: 'Kipas Angin, Setrika & Lampu LED',
+                desc: 'Kipas angin berdiri/meja, setrika listrik hemat daya, teko listrik, dan lampu LED rumah.',
+                tag: 'Bergaransi',
+                icon: 'zap',
+                color: 'bg-purple-50 text-purple-700'
+            },
+            {
+                id: 8,
+                category: 'penyimpanan',
+                categoryLabel: 'Wadah Penyimpanan & Organizer',
+                title: 'Hanger Baju & Jemuran Lipat Aluminium',
+                desc: 'Jemuran pakaian kokoh anti karat, gantungan baju dewasa & anak, serta jepitan jemuran.',
+                tag: 'Praktis',
+                icon: 'shirt',
+                color: 'bg-blue-50 text-brand-navy'
+            },
+            {
+                id: 9,
+                category: 'dekorasi',
+                categoryLabel: 'Dekorasi & Ruang Keluarga',
+                title: 'Meja Lipat & Kursi Plastik Kokoh',
+                desc: 'Meja belajar lipat, kursi santai teras, bangku anak, hingga meja serbaguna ruang tamu.',
+                tag: 'Siap Pakai',
+                icon: 'armchair',
+                color: 'bg-amber-50 text-amber-600'
+            }
+        ];
+
+        const productGrid = document.getElementById('product-grid');
+        const emptyCatalog = document.getElementById('empty-catalog');
+        const searchInput = document.getElementById('catalog-search');
+        const tabButtons = document.querySelectorAll('.tab-btn');
+
+        let activeCategory = 'all';
+        let searchQuery = '';
+
+        // Render Kartu Katalog
+        function renderCatalog() {
+            const filtered = catalogItems.filter(item => {
+                const matchesCategory = activeCategory === 'all' || item.category === activeCategory;
+                const matchesSearch = item.title.toLowerCase().includes(searchQuery) || 
+                                      item.desc.toLowerCase().includes(searchQuery) ||
+                                      item.categoryLabel.toLowerCase().includes(searchQuery);
+                return matchesCategory && matchesSearch;
+            });
+
+            productGrid.innerHTML = '';
+
+            if (filtered.length === 0) {
+                emptyCatalog.classList.remove('hidden');
+            } else {
+                emptyCatalog.classList.add('hidden');
+                filtered.forEach(item => {
+                    const waMessage = encodeURIComponent(`Halo NEKA PANDEGLANG, saya ingin menanyakan stok dan harga untuk kategori "${item.categoryLabel}" khususnya produk: ${item.title}.`);
+                    const waLink = `https://wa.me/628175205826?text=${waMessage}`;
+
+                    const card = document.createElement('div');
+                    card.className = 'bg-white rounded-2xl border border-slate-200/80 p-6 shadow-card hover:shadow-soft hover:border-brand-terracotta/40 transition-all flex flex-col justify-between';
+                    card.innerHTML = `
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <div class="w-11 h-11 rounded-xl ${item.color} flex items-center justify-center">
+                                    <i data-lucide="${item.icon}" class="w-5 h-5"></i>
+                                </div>
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-brand-sand text-brand-navy">
+                                    ${item.tag}
+                                </span>
+                            </div>
+                            <span class="text-xs font-medium text-brand-terracotta block mb-1">${item.categoryLabel}</span>
+                            <h3 class="text-lg font-bold text-brand-navy mb-2 leading-snug">${item.title}</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-6">${item.desc}</p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100">
+                            <a href="${waLink}" target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-brand-cream hover:bg-brand-emerald text-brand-navy hover:text-white border border-slate-200 hover:border-brand-emerald font-semibold text-sm py-2.5 px-4 rounded-xl transition-colors">
+                                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                <span>Tanya Stok via WhatsApp</span>
+                            </a>
+                        </div>
+                    `;
+                    productGrid.appendChild(card);
+                });
+                lucide.createIcons();
+            }
+        }
+
+        // Event Listener Filter Tab
+        tabButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                tabButtons.forEach(b => {
+                    b.classList.remove('active', 'bg-brand-navy', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                });
+                btn.classList.add('active', 'bg-brand-navy', 'text-white', 'shadow-sm');
+                btn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+
+                activeCategory = btn.getAttribute('data-category');
+                renderCatalog();
+            });
+        });
+
+        // Event Listener Pencarian Katalog
+        searchInput.addEventListener('input', (e) => {
+            searchQuery = e.target.value.toLowerCase().trim();
+            renderCatalog();
+        });
+
+        // Render awal
+        renderCatalog();
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Status Jam Buka Real-time (WIB / UTC+7)
+        function updateStoreStatus() {
+            try {
+                const now = new Date();
+                // Konversi ke waktu Jakarta (WIB)
+                const wibString = now.toLocaleString('en-US', { timeZone: 'Asia/Jakarta' });
+                const wibDate = new Date(wibString);
+                const hour = wibDate.getHours();
+
+                const heroBadge = document.getElementById('hero-status-badge');
+                const liveStatus = document.getElementById('live-open-status');
+
+                // Toko buka mulai pukul 08.00 hingga tutup malam (asumsi operasional standar ritel 08.00 - 21.00 WIB)
+                if (hour >= 8 && hour < 21) {
+                    if (heroBadge) {
+                        heroBadge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span><span>Sedang Buka • Mulai Pukul 08.00 WIB</span>`;
+                    }
+                    if (liveStatus) {
+                        liveStatus.textContent = 'Sedang Buka (Buka sejak 08.00 WIB)';
+                        liveStatus.className = 'text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800';
+                    }
+                } else {
+                    if (heroBadge) {
+                        heroBadge.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-500"></span><span>Tutup • Buka Pukul 08.00 WIB</span>`;
+                    }
+                    if (liveStatus) {
+                        liveStatus.textContent = 'Tutup • Buka Pukul 08.00 WIB';
+                        liveStatus.className = 'text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-100 text-amber-800';
+                    }
+                }
+            } catch (e) {
+                console.error('Gagal memuat status waktu:', e);
+            }
+        }
+        updateStoreStatus();
+
+        // Formulir Cek Ketersediaan Barang -> Redirect ke WhatsApp
+        const stockForm = document.getElementById('stock-check-form');
+        const formFeedback = document.getElementById('form-feedback');
+
+        stockForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('customer-name').value.trim();
+            const category = document.getElementById('item-category').value;
+            const detail = document.getElementById('item-detail').value.trim();
+
+            if (!name || !detail) return;
+
+            const message = `Halo *NEKA PANDEGLANG*,\n\nSaya *${name}* ingin mengecek ketersediaan stok barang:\n• *Kategori:* ${category}\n• *Detail Barang:* ${detail}\n\nMohon informasinya ya, terima kasih!`;
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/628175205826?text=${encodedMessage}`;
+
+            formFeedback.classList.remove('hidden');
+            setTimeout(() => {
+                window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+            }, 400);
+        });
+
+        // Scroll Reveal Animation
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Tahun dinamis di footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
